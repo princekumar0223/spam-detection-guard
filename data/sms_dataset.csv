@@ -1,0 +1,76 @@
+text,label
+"Hey bro are you coming to college today?",safe
+"Call me when you reach home.",safe
+"Your OTP is 482931. Do not share it with anyone.",safe
+"I am stuck in traffic, will be 10 minutes late.",safe
+"Can you send me the notes from today's OS class?",safe
+"Happy birthday! Have a great year ahead.",safe
+"Your Airtel recharge of Rs 299 is successful. Validity 28 days.",safe
+"Meeting is shifted to 4 PM in the seminar hall.",safe
+"Please pick up milk and bread on your way back.",safe
+"Rs 500.00 debited from A/C XX4321 via UPI. Available balance Rs 4,210.",safe
+"Did you submit the DBMS assignment on the portal?",safe
+"Your cab has arrived outside the main gate.",safe
+"Good night, talk to you tomorrow morning.",safe
+"Your train is on time and will arrive at Platform 3.",safe
+"Reminder: Dentist appointment tomorrow at 11 AM.",safe
+"Thanks for helping me with the Python code earlier!",safe
+"Your Zomato order has been delivered. Enjoy your meal!",safe
+"Where are you right now? We are waiting near the canteen.",safe
+"Bank alert: Your cheque #10492 has been cleared.",safe
+"Exam admit card download starts from Monday.",safe
+"Let's play cricket at 5 PM if it doesn't rain.",safe
+"OTP for your IRCTC login is 739104. Valid for 10 minutes. Never share OTP.",safe
+"Mom asked if you are coming home this weekend.",safe
+"Your parcel from Flipkart has been delivered to security.",safe
+"See you at the bus stop at 8:30 AM tomorrow.",safe
+"Congratulations! U won a FREE gift. Click now!",spam
+"URGENT! You have won Rs 50000. Reply WIN now.",spam
+"Get FREE recharge today. Limited offer!",spam
+"Win a brand new bike! Text JOIN to 56789 now.",spam
+"Flat 70% OFF on footwear today only! Visit our store now.",spam
+"You got selected for a free cash prize! Claim b4 midnight.",spam
+"FREE data pack 10GB! Reply YES to activate this special promo.",spam
+"Instant personal loan approved in 2 mins! No documents needed.",spam
+"Hurry! Huge festive sale starts today. Buy 1 get 1 free!",spam
+"Earn Rs 3000 per day from home! Msg us on WhatsApp now.",spam
+"Lucky draw winner! Claim your free shopping voucher worth Rs 1000.",spam
+"Get 50% cashback on your first recharge! Offer valid 2day only.",spam
+"Special discount coupon for you! Use code SAVE80 before it expires.",spam
+"Win Rs 1 Lakh cash every week! Subscribe to our contest now.",spam
+"Free movie tickets for 2! Click here to grab your weekend pass.",spam
+"Mega sale alert! Smartphones starting at Rs 4999. Limited stock.",spam
+"U r pre-approved for a lifetime free credit card! Apply today.",spam
+"Double bonus on rummy app! Deposit Rs 100 and play now.",spam
+"Cheap flight deals starting at Rs 999! Book now before prices rise.",spam
+"Claim ur free smartwatch gift! Only shipping charges apply.",spam
+"Exclusive VIP offer: Get flat 60% off on gym plans this week.",spam
+"Congratulations! Ur mobile number won a surprise reward! Text CLAIM.",spam
+"Hot job offer: Part-time typing work Rs 2000/day. Join fast!",spam
+"Free beauty kit sample! Order now while stocks last.",spam
+"Bumper prize! U won Rs 25,000 voucher. Call toll-free number now.",spam
+"🚨 Ur account blocked! Verify now: http://fake-bank.com",phishing
+"Your KYC expired. Update immediately to avoid suspension at http://kyc-update-now.xyz",phishing
+"⚠️ Bank alert! Click http://sbi-verify-otp.top and enter OTP to secure account.",phishing
+"WhatsApp security warning: verify ur account now or lose access: http://wa-verify-check.tk",phishing
+"URGENT: Ur SBI NetBanking is suspended. Update password at http://sbi-login-help.xyz",phishing
+"Dear user, ur electricity will be cut tonight. Pay bill at http://power-bill-pay.click",phishing
+"PAN card not linked! Ur bank account will close 2day. Click http://pan-kyc-link.top",phishing
+"HDFC Alert: Enter ur PIN & OTP at http://hdfc-secure-check.ml to stop Rs 15000 debit.",phishing
+"Ur debit card is blocked! Reactivate asap at http://192.168.0.10/card-unlock",phishing
+"You received Rs 12000 cashback! Enter UPI PIN to accept at http://upi-claim-reward.xyz",phishing
+"Final warning: Ur Paytm wallet is frozen. Verify KYC here http://paytm-kyc-desk.cf",phishing
+"Courier delivery failed: Update address & pay Rs 10 via card at http://indiapost-track.xyz",phishing
+"Ur Netflix account is suspended due to failed payment. Update card at http://netflix-fix.click",phishing
+"Income tax refund of Rs 18,450 approved. Submit bank login at http://tax-claim-portal.work",phishing
+"ICICI Alert: Unusual login detected. Confirm password now at http://icici-auth-check.top",phishing
+"Ur SIM card will be deactivated in 2 hours! Update KYC at http://sim-verify-now.xyz",phishing
+"Amazon security: Someone logged into ur account. Confirm credentials at http://amzn-alert.gq",phishing
+"Urgent! Verify ur Google account password immediately at http://bit.ly/3fakeLogin",phishing
+"Axis Bank: Ur account is on hold. Share OTP and login at http://axis-unlock-help.xyz",phishing
+"Ur Aadhaar KYC is pending. Account freeze tonight! Click http://uidai-kyc-update.tk",phishing
+"WhatsApp prize! Verify ur bank details and PIN at http://wa-reward-claim.xyz",phishing
+"Bank Warning: Enter your 6 digit OTP at http://tinyurl.com/fakebank99 to cancel transaction.",phishing
+"Ur Instagram account violated rules. Appeal with password at http://ig-support-verify.click",phishing
+"Electricity dept alert: Update meter no & card details at http://bill-desk-pay.work",phishing
+"Ur credit card is blocked for security. Confirm CVV and PIN at http://card-verify-portal.top",phishing

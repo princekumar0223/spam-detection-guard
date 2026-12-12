@@ -1,0 +1,76 @@
+text,label
+"Hi team, please find attached the meeting schedule for tomorrow.",safe
+"Your Amazon order #402-1938 has been shipped and will arrive on Friday.",safe
+"Reminder: Your college database lab starts at 10 AM in Room 204.",safe
+"Hey, are we still meeting at the library after the afternoon lecture?",safe
+"Please review the attached project report draft and share your feedback.",safe
+"Your monthly electricity bill of Rs 1,420 has been paid successfully.",safe
+"Thank you for registering for the annual coding workshop this Saturday.",safe
+"Hi Priya, I have shared the Google Drive folder with the presentation slides.",safe
+"Dear student, your semester exam timetable is now available on the college portal.",safe
+"Your flight booking for Delhi on 18th May is confirmed. Have a safe trip.",safe
+"Hello, just checking if you received the internship application form I sent.",safe
+"Your library book 'Computer Networks' is due for return next Monday.",safe
+"Team lunch is scheduled for 1:30 PM at the campus cafeteria.",safe
+"Receipt for your broadband recharge of Rs 799. Thank you for using our service.",safe
+"Hi Rahul, please bring your practical file tomorrow for internal assessment.",safe
+"Your doctor appointment with Dr. Mehta is confirmed for 5:00 PM today.",safe
+"Weekly digest: New lecture notes for Machine Learning have been uploaded.",safe
+"Good morning, the placement cell will conduct a resume review session on Thursday.",safe
+"Your Swiggy order has been picked up by the delivery partner.",safe
+"Reminder: Submit your assignment before Friday 5 PM through the LMS.",safe
+"Hi Mom, reached hostel safely. Will call you in the evening after dinner.",safe
+"Notice: The college campus will remain closed this Wednesday for a public holiday.",safe
+"Your train ticket PNR 2849103847 is confirmed in Coach B2.",safe
+"Thanks for attending today's seminar on cloud computing.",safe
+"Please note that tomorrow's physics tutorial is shifted to 2 PM.",safe
+"Congratulations! You have won a brand new iPhone 16. Click now to claim your prize.",spam
+"Limited time offer! Get 90% discount on designer watches. Buy now!",spam
+"You have been selected for a Rs 50,000 cash reward. Claim immediately!",spam
+"Flash Sale! Shop today and get flat 80% off on all electronics. Hurry!",spam
+"Earn Rs 5,000 daily working from home! No experience required. Join today!",spam
+"Exclusive deal just for you! Free gift voucher worth Rs 2,000 waiting.",spam
+"Special offer: Buy 1 get 3 free on premium skincare products. Order now!",spam
+"Win a free vacation to Goa! Enter our lucky draw before midnight tonight.",spam
+"Pre-approved personal loan up to Rs 10 lakh at zero processing fee. Apply now!",spam
+"Mega clearance sale ends tonight! Grab branded shoes starting at Rs 299.",spam
+"Congratulations! Your email ID won our monthly jackpot draw. Reply to collect.",spam
+"Get instant followers and likes for your social media page at lowest prices!",spam
+"Hot deals! Up to 75% discount on laptops and accessories this weekend only.",spam
+"Claim your complimentary gym membership and health kit today!",spam
+"Double your money in 30 days with our guaranteed crypto trading plan!",spam
+"Special credit card offer: Lifetime free card with 10,000 bonus reward points.",spam
+"Hurry! Only 2 hours left to unlock your free shopping coupon worth Rs 5,000.",spam
+"Win exciting prizes every hour! Spin the wheel now and get free cashback.",spam
+"Cheap medicines online! Up to 70% off with free home delivery.",spam
+"You are our lucky visitor of the day! Tap here to receive your surprise gift.",spam
+"Make extra income part-time from your phone! Limited seats available, register now.",spam
+"Unbelievable discount! Branded headphones at 85% off today only.",spam
+"Free Netflix and Prime subscription for 1 year! Click to activate offer.",spam
+"Massive festive bonanza! Win gold coins and cash vouchers on every purchase.",spam
+"Lowest insurance premiums guaranteed! Click here for a free instant quote.",spam
+"Your bank account has been suspended due to unusual activity. Verify immediately at http://fake-bank-login.com",phishing
+"Security alert! Confirm your password now to avoid permanent account closure at http://account-verify-check.xyz",phishing
+"Your email account will be terminated within 24 hours. Login immediately at http://mail-security-update.top",phishing
+"Dear customer, unusual login detected from unknown device. Click http://secure-login-help.xyz and enter your banking credentials.",phishing
+"Urgent: Your NetBanking access is blocked. Update your PAN and password at http://netbank-kyc-update.com",phishing
+"Your PayPal account has been limited. Confirm your credit card details immediately at http://paypal-restore-access.tk",phishing
+"Final warning: Your Microsoft 365 password expires today. Keep same password here: http://ms-login-portal.click",phishing
+"IRS Tax Refund Notice: You are eligible for a refund. Submit your bank account and SSN at http://tax-refund-claim.work",phishing
+"Your debit card has been temporarily frozen. Enter your PIN and OTP at http://card-unblock-center.ml",phishing
+"Action required: Unauthorized transaction of Rs 24,500 attempted. Cancel it now at http://192.168.1.45/bank-verify",phishing
+"Dear user, your Google account storage is full and emails will bounce. Verify password at http://drive-quota-fix.xyz",phishing
+"KYC verification failed! Your bank account will be deactivated today. Upload Aadhaar and login at http://kyc-online-portal.cf",phishing
+"Apple ID locked for security reasons. Unlock your account by signing in at http://appleid-support-verify.top",phishing
+"Your Amazon Prime payment failed. Update card number and CVV immediately at http://amazon-billing-fix.xyz",phishing
+"Helpdesk Alert: Your university email will be deleted unless you confirm your username and password at http://campus-mail-reset.gq",phishing
+"Suspicious sign-in attempt on your SBI account. Verify your OTP and login credentials at http://sbi-alert-desk.com",phishing
+"Your parcel could not be delivered due to incomplete address. Pay Rs 25 redelivery fee with card at http://post-track-fee.xyz",phishing
+"Netflix billing problem: Your membership is on hold. Re-enter payment details at http://netflix-update-card.click",phishing
+"IT Department Notice: Mandatory password migration required today. Sign in at http://portal-auth-check.loan",phishing
+"Dear customer, your UPI ID is blocked. Verify your bank pin immediately at http://upi-helpdesk-verify.top",phishing
+"Your HDFC credit card reward points worth Rs 8,400 expire tonight. Redeem by logging in at http://hdfc-points-claim.xyz",phishing
+"Security Warning: Someone tried to reset your password. Secure your account immediately at http://bit.ly/3xFakeAuth",phishing
+"Bank compliance update required within 24 hours. Enter your account number and password at http://compliance-kyc-form.work",phishing
+"Your WhatsApp Web session is compromised. Verify login code and credentials at http://wa-security-check.tk",phishing
+"Important: Your income tax e-filing account is suspended. Login with banking password at http://efiling-verify-now.xyz",phishing
